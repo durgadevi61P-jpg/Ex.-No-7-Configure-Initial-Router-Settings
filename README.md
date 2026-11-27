@@ -1,5 +1,5 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
+# Date: 27.11.2026
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -16,7 +16,10 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+<img width="1920" height="1200" alt="Screenshot (389)" src="https://github.com/user-attachments/assets/5a159e48-f707-4a02-818e-5edd4e30813f" />
+<img width="1920" height="1200" alt="Screenshot (387)" src="https://github.com/user-attachments/assets/d11099fd-8258-47e9-882e-741d22662759" />
+<img width="1920" height="1200" alt="Screenshot (386)" src="https://github.com/user-attachments/assets/0cdafea5-e7b8-428b-a76c-f22140ab6cf0" />
+
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
@@ -84,6 +87,11 @@ ________________________________________
 •	MOTD banner display<br>
 •	Password prompts<br>
 •	Saved configuration in NVRAM and flash<br>
+<img width="1920" height="1200" alt="Screenshot (381)" src="https://github.com/user-attachments/assets/2f327181-d8a9-49ab-b5c4-df62689fe90e" />
+<img width="1920" height="1200" alt="Screenshot (385)" src="https://github.com/user-attachments/assets/804140f8-be05-4a11-ae7f-3efd1e8d3eff" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3f9186a7-41ab-43ab-a40d-d0d17061a3f0" />
+<img width="1920" height="1200" alt="Screenshot (388)" src="https://github.com/user-attachments/assets/a147850b-88c7-4faa-95b3-f6066e97df05" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
